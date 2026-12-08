@@ -1,0 +1,282 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Montserrat", Arial, sans-serif;
+  color: #222222;
+  line-height: 1.5;
+}
+
+.container {
+  width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.header {
+  border-bottom: 1px solid #eeeeee;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  margin-bottom: 40px;
+}
+
+.headerTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logoNumber {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1d4ed8;
+  margin-right: 8px;
+}
+
+.logoText {
+  font-size: 20px;
+  font-weight: 700;
+  color: #d9232e;
+}
+
+.phone {
+  font-size: 18px;
+  font-weight: 700;
+  margin-right: 25px;
+}
+
+.buttonRed {
+  background-color: #d9232e;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.buttonRed:hover {
+  background-color: #b81c26;
+}
+
+.buttonFull {
+  width: 100%;
+  font-size: 15px;
+}
+
+.topBlock {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 50px;
+}
+
+.promoPhoto {
+  width: 260px;
+}
+
+.promoPhoto img {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid #eeeeee;
+}
+
+.promoInfo {
+  width: 500px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.promoBadge {
+  display: inline-block;
+  background-color: #f3f5f8;
+  color: #1d4ed8;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 4px 12px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.promoTitle {
+  font-size: 24px;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 15px;
+  line-height: 1.3;
+}
+
+.promoPrice {
+  color: #d9232e;
+  font-weight: 700;
+  font-size: 28px;
+}
+
+.promoDates {
+  font-size: 14px;
+  color: #555555;
+  margin-bottom: 25px;
+}
+
+.promoSlogan {
+  background-color: #f3f5f8;
+  border-left: 4px solid #1d4ed8;
+  padding: 15px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.promoFormBox {
+  width: 350px;
+  background-color: #f8f9fa;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px 25px;
+}
+
+.formTitle {
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.formSubtitle {
+  font-size: 13px;
+  color: #555555;
+  margin-bottom: 15px;
+}
+
+.promoForm input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: "Montserrat", Arial, sans-serif;
+}
+
+.bottomBlock {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-bottom: 60px;
+}
+
+.column {
+  width: 360px;
+}
+
+.blockTitle {
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.simpleList {
+  padding-left: 20px;
+  margin-top: 0;
+  margin-bottom: 30px;
+  font-size: 14px;
+  color: #333333;
+}
+
+.simpleList li {
+  margin-bottom: 8px;
+}
+
+.noMargin {
+  margin-bottom: 0;
+}
+
+.doctorsSlider {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.arrowBtn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid #cccccc;
+  background-color: #ffffff;
+  cursor: pointer;
+  font-size: 16px;
+  color: #555555;
+}
+
+.doctorCard {
+  text-align: center;
+  width: 120px;
+}
+
+.doctorCard img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.doctorCard p {
+  font-size: 13px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.grayCard {
+  background-color: #f3f5f8;
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin-bottom: 30px;
+}
+
+.reviewsList {
+  display: flex;
+  flex-direction: column;
+}
+
+.reviewLink {
+  color: #1d4ed8;
+  font-size: 14px;
+  margin-bottom: 12px;
+  text-decoration: underline;
+}
+
+.reviewLink:hover {
+  color: #d9232e;
+}
+
+.advantageItem {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.advantageItem img {
+  width: 44px;
+  height: 44px;
+  margin-right: 15px;
+  background-color: #f3f5f8;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.advantageItem p {
+  font-size: 14px;
+  margin: 0;
+  color: #333333;
+}
